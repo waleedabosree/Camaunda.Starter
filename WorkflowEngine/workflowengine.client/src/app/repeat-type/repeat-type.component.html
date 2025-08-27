@@ -1,0 +1,27 @@
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped">
+        <thead>
+          <tr>
+            <th *ngFor="let col of columns">{{ col.templateOptions?.label }}</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody *ngIf="field.fieldGroup">
+          <tr *ngFor="let group of field.fieldGroup; let i = index;">
+          <td *ngFor="let f of group.fieldGroup">
+               <formly-field [field]="f"></formly-field>
+         </td>
+         <td>
+      <button class="btn btn-danger btn-sm" type="button" (click)="remove(i)">
+        Remove
+      </button>
+    </td>
+  </tr>
+</tbody>
+
+      </table>
+
+      <button class="btn btn-primary btn-sm" type="button" (click)="add()">
+        Add Row
+      </button>
+    </div>

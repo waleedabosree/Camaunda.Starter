@@ -1,0 +1,10 @@
+﻿<div class="row">
+  <div class="col-md-6">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <formly-form [form]="form" [model]="model" [fields]="fields"></formly-form>
+        <button mat-raised-button color="primary">Submit</button>
+    </form>
+
+    <pre>{{ model | json }}</pre>
+ </div>
+</div>

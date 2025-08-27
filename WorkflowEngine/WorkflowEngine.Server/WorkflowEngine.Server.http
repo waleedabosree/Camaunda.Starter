@@ -1,0 +1,7 @@
+@WorkflowEngine.Server_HostAddress = http://localhost:5123
+
+GET {{WorkflowEngine.Server_HostAddress}}/weatherforecast/
+GET {{WorkflowEngine.Server_HostAddress}}/request/
+Accept: application/json
+
+###

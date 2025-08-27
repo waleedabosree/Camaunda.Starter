@@ -1,0 +1,84 @@
+[
+  {
+    "key": "requestId",
+    "type": "input",
+    "className": "col-md-6 form-control",
+    "templateOptions": {
+      "type": "text",
+      "label": "رقم الطلب",
+      "readonly": true
+    }
+  },
+  {
+    "key": "requesterName",
+    "type": "input",
+    "className": "col-md-6 form-control",
+    "templateOptions": {
+      "type": "text",
+      "label": "اسم الطالب",     
+      "readonly": true
+    }
+  },
+   {
+    "key": "creationDate",
+    "type": "input",
+    "className": "col-md-6 form-control",
+    "templateOptions": {
+      "type": "text",
+      "label": "تاريخ الإنشاء",
+      "readonly": true
+    }
+  },
+   {
+    "key": "expiryDate",
+    "type": "input",
+    "className": "col-md-6 form-control",
+    "templateOptions": {
+      "type": "text",
+      "label": "تاريخ الانتهاء",
+      "readonly": true
+    }
+  },
+    {
+    "key": "status",
+    "type": "input",
+    "className": "col-md-6 form-control",
+    "templateOptions": {
+      "type": "text",
+      "label": "الحالة",
+      "readonly": true
+    }
+  },
+  {
+    "key": "attachments",
+    "type": "repeat",
+    "templateOptions": {
+      "addText": "Add Attachment"
+    },
+    "fieldArray": {
+      "fieldGroup": [
+        {
+          "key": "fileName",
+          "type": "label",
+          "templateOptions": {
+            "label": "File Name"            
+          }
+        },
+        {
+          "key": "fileType",
+          "type": "label",
+          "templateOptions": {
+            "label": "File Type"
+          }
+        },
+        {
+          "key": "fileSize",
+          "type": "label",
+          "templateOptions": {
+            "label": "File Size"
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,6 @@
+@CQRS.Starter_HostAddress = http://localhost:5198
+
+GET {{CQRS.Starter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
